@@ -7,7 +7,7 @@
 
 ## Part 1: SwiftGen
 
-* [[Steps 1.x|1.SwiftGen]]
+* [[Steps 1.x (Install & Setup SwiftGen)|1.SwiftGen]]
 
 ## Part 2: Sourcery
 
