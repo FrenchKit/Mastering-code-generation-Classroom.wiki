@@ -1,4 +1,4 @@
-# Classroom: Mastering Code Generation with SwiftGen & Sourcery
+# Classroom walkthrough (TOC)
 
 ## Introduction
 
@@ -7,7 +7,13 @@
 
 ## Part 1: SwiftGen
 
-[[Follow the walkthrough for SwiftGen here|1-SwiftGen]]
+* [[Steps 1.x|1.SwiftGen]]
 
 ## Part 2: Sourcery
+
+* [[Steps 2.x (Presentation)|2.Sourcery-Discover]]
+* [[Steps 3.x (AutoCases)|3.Sourcery-AutoCases]]
+* [[Steps 4.x (AutoCases)|4.Sourcery-AutoJSONDeserializable]]
+* [[Steps 5.x (AutoCases)|5.Sourcery-AutoEquatable-AutoHashable]]
+* [[Steps 6.x (AutoCases)|6.Sourcery-AutoStringProperties]]
 
