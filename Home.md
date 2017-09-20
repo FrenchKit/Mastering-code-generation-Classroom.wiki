@@ -16,3 +16,4 @@
 * [[Steps 4.x (AutoJSONDeserializable)|4.Sourcery-AutoJSONDeserializable]]
 * [[Steps 5.x (AutoEquatable/AutoHashable)|5.Sourcery-AutoEquatable-AutoHashable]]
 * [[Steps 6.x (AutoStringProperties)|6.Sourcery-AutoStringProperties]]
+* [[Going Further with Sourcery|7.Sourcery More]]
