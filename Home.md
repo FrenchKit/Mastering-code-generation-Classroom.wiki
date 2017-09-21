@@ -2,8 +2,8 @@
 
 ## Introduction
 
-* Clone the repo: semi-empty project
-* Quick project tour: lots of hard-coded strings
+* Clone the repo (`master` branch) to get the existing project that we'll improve during the classroom
+* Quick project tour: see lots of hard-coded strings and repetitive code to maintain
 
 ## Part 1: SwiftGen
 
