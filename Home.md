@@ -11,7 +11,7 @@
 
 ## Part 2: Sourcery
 
-* [[Steps 2.x (Presentation)|2.Sourcery-Discover]]
+* [[Steps 2.x (Discover the tool & your first template)|2.Sourcery-Discover]]
 * [[Steps 3.x (AutoCases)|3.Sourcery-AutoCases]]
 * [[Steps 4.x (AutoJSONDeserializable)|4.Sourcery-AutoJSONDeserializable]]
 * [[Steps 5.x (AutoEquatable/AutoHashable)|5.Sourcery-AutoEquatable-AutoHashable]]
