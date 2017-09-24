@@ -9,7 +9,7 @@
 
 * [[Steps 1.x (Install & Setup SwiftGen)|1.SwiftGen]]
 
-## Part 2: Sourcery
+## Parts 2-7: Sourcery
 
 * [[Steps 2.x (Discover the tool & your first template)|2.Sourcery-Discover]]
 * [[Steps 3.x (AutoCases)|3.Sourcery-AutoCases]]
@@ -18,6 +18,6 @@
 * [[Steps 6.x (custom template: AutoStringProperties)|6.Sourcery-AutoStringProperties]]
 * [[Going Further with Sourcery|7.Sourcery More]]
 
-## Part 3: Gyro
+## Part 8: Gyro
 
 * [[Discover gyro|8.gyro]]
