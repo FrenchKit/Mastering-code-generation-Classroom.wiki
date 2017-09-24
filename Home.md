@@ -20,4 +20,4 @@
 
 ## Part 8: Gyro
 
-* [[Steps 8.x (Discover gyro, replace our models with generated ones from an xcdatamodel, add Realm) |8.gyro]]
+* [[Steps 8.x (Discover gyro, generate models from an xcdatamodel, add Realm) |8.gyro]]
